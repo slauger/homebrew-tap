@@ -5,12 +5,11 @@ This is a [Homebrew tap](https://docs.brew.sh/Taps) for macOS tools by [@slauger
 ## Installation
 
 ```bash
-# Add the tap
-brew tap slauger/tap
-
-# Install espresso
-brew install espresso
+# Install directly (tap is added automatically)
+brew install slauger/tap/espresso
 ```
+
+**Note:** The full tap name `slauger/tap/espresso` is required because there's another package called `espresso` in Homebrew.
 
 ## Available Formulae
 
@@ -19,7 +18,7 @@ brew install espresso
 Keep your macOS apps awake and monitor notifications.
 
 ```bash
-brew install espresso
+brew install slauger/tap/espresso
 ```
 
 **Features:**
@@ -34,7 +33,7 @@ brew install espresso
 Homebrew will automatically check for updates. To upgrade manually:
 
 ```bash
-brew upgrade espresso
+brew upgrade slauger/tap/espresso
 ```
 
 ## More Information
